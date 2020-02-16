@@ -15,6 +15,7 @@
 
 ### English
 
+* https://libretechtips.gitlab.io/detailed-tests-of-search-engines-google-startpage-bing-duckduckgo-metager-ecosia-swisscows-searx-qwant-yandex-and-mojeek/
 * https://trisquel.info/en/forum/searx-metasearch-engine
 * http://directory.fsf.org/wiki/Searx.me_search
 * http://libreprojects.net
