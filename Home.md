@@ -1,5 +1,5 @@
 ## User Documentation
-* Available public searx instances: https://searx.space
+* Available public searx instances: https://searx.space ([onion URL](http://searxspbitokayvkhzhsnljde7rqmn7rvoga6e4waeub3h7ug3nghoad.onion/))
 
 ## Admin Documentation
 * [Installation and setup guide](https://github.com/asciimoo/searx/wiki/Installation)
