@@ -1,6 +1,6 @@
 ## Classic installation
 
-The installation instruction has been moved to the documentations.  See https://asciimoo.github.io/searx/admin/installation.html
+See https://asciimoo.github.io/searx/admin/installation.html
 
 
 ## With docker
