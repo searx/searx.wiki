@@ -27,6 +27,8 @@
 * https://www.bestvpn.com/privacy-search-engines/
 * https://www.reddit.com/r/privacy/comments/6jks7u/is_searx_enough_for_anonymous_searching/?sort=old
 * https://www.youtube.com/watch?time_continue=280&v=iVfnQUovgWA
+* https://videos.lukesmith.xyz/videos/watch/bbbdc7c5-da11-462b-9f22-46626e27ea14
+* https://videos.lukesmith.xyz/videos/watch/e0f5a4d7-070d-4a03-aca4-3d898b5c5002
 
 ### mailing lists
 * https://www.mail-archive.com/tor-bugs@lists.torproject.org/msg100153.html
