@@ -27,7 +27,7 @@ Technicaly:
 
 # Searx engine database
 
-Looking at the issue (What is the data lifecycle ? #2052)[https://github.com/asciimoo/searx/issues/2052],  there is another way to deal with that.
+Looking at the issue [What is the data lifecycle ? #2052](https://github.com/asciimoo/searx/issues/2052),  there is another way to deal with that.
 
 Why not make something similar to wikidata but only for searx: one entry per engine (and entries for currencies, DOI).
 The code could even be one field on a entry.
